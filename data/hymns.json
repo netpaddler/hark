@@ -5468,6 +5468,82 @@
     "notes": "Text from the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2024/04/4.21.24Bulletin-am-6x9-1.pdf. Credit as printed: Charles Wesley, 1746; alt. | DARWALL 6.6.6.6.8.8. / John Darwall, 1770. Syllable hyphens in the music underlay are joined into words. The credit line shows no copyright notice on the text."
   },
   {
+    "number": 318,
+    "title": "Lo! He Comes with Clouds Descending",
+    "section": null,
+    "author": "Charles Wesley (sts. 1-2, 5); John Cennick (sts. 3-4)",
+    "translator": null,
+    "composer": "From John Francis Wade's Cantus Diversi (1751)",
+    "tune": "HOLYWOOD",
+    "tune_book": "1990 Trinity Hymnal",
+    "alt_tunes": [
+      {
+        "tune": "HELMSLEY",
+        "composer": "attr. Thomas Olivers (1765)",
+        "meter": null,
+        "book": null,
+        "number": null,
+        "source_url": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf"
+      }
+    ],
+    "year_text": "1752, 1758; alt. 1760",
+    "public_domain": true,
+    "copyright_note": null,
+    "source_url": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf",
+    "stanzas": [
+      [
+        "Lo! He comes with clouds descending,",
+        "once for favored sinners slain;",
+        "thousand thousand saints attending",
+        "swell the triumph of his train.",
+        "Allelujah! Allelujah! Allelujah!",
+        "God appears on earth to reign."
+      ],
+      [
+        "Ev'ry eye shall now behold him,",
+        "robed in dreadful majesty;",
+        "those who set at naught and sold him,",
+        "pierced, and nailed him to the tree,",
+        "deeply wailing, deeply wailing, deeply wailing,",
+        "shall the true Messiah see."
+      ],
+      [
+        "Ev'ry island, sea, and mountain,",
+        "heav'n and earth, shall flee away;",
+        "all who hate him must, confounded,",
+        "hear the trump proclaim the day:",
+        "Come to judgment! Come to judgment! Come to judgment!",
+        "Come to judgment, come away!"
+      ],
+      [
+        "Now Redemption, long expected,",
+        "see in solemn pomp appear!",
+        "All his saints, by man rejected,",
+        "now shall meet him in the air.",
+        "Allelujah! Allelujah! Allelujah!",
+        "See the day of God appear!"
+      ],
+      [
+        "Yea, amen! let all adore thee,",
+        "high on thine eternal throne;",
+        "Savior, take the pow'r and glory,",
+        "claim the kingdom for thine own:",
+        "O come quickly, O come quickly, O come quickly;",
+        "allelujah! come, Lord, come."
+      ]
+    ],
+    "stanza_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "refrain": null,
+    "refrain_after_each_stanza": false,
+    "notes": "Text from the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf. Credit as printed: St. 1-2, 5 Charles Wesley, 1758; St. 3-4, John Cennick, 1752; Alt. by Martin Madan, 1750 / HELMSLEY 8.7.8.7. attr. Thomas Olivers, 1765. Syllable hyphens in the music underlay are joined into words. The credit line shows no copyright notice on the text. Trinity Hymnal (1990) no. 318 sets these words to HOLYWOOD (https://hymnary.org/hymn/TH1990/318); Faith's bulletin prints HELMSLEY. The bulletin dates Madan's alteration 1750; hymnary.org dates it 1760, which is used here. Background: John Cennick published an Advent hymn on the Lord's return in 1752; Charles Wesley recast it in Hymns of Intercession for All Mankind, 1758; Martin Madan combined the two. It draws on Revelation 1:7."
+  },
+  {
     "number": 319,
     "title": "Day of Judgment! Day of Wonders!",
     "section": null,
@@ -5578,6 +5654,62 @@
     "refrain": null,
     "refrain_after_each_stanza": false,
     "notes": "Text from the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/09/9.20.26Bulletin-pm-6x9-1.pdf. Credit: Lawrence Tuttiett, 1854. Tune MELITA, John B. Dykes, 1861. Syllable hyphens in the music underlay are joined into words. The credit line shows no copyright notice on the text."
+  },
+  {
+    "number": 324,
+    "title": "Christ Is Coming!",
+    "section": null,
+    "author": "John Ross Macduff",
+    "translator": null,
+    "composer": "Joachim Neander (1680); alt. 1990",
+    "tune": "NEANDER",
+    "year_text": "1853",
+    "public_domain": true,
+    "copyright_note": null,
+    "source_url": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf",
+    "stanzas": [
+      [
+        "Christ is coming! Let creation",
+        "from her groans and travail cease;",
+        "let the glorious proclamation",
+        "hope restore and faith increase:",
+        "Christ is coming! Christ is coming!",
+        "Come, thou blessed Prince of Peace."
+      ],
+      [
+        "Earth can now but tell the story",
+        "of thy bitter cross and pain;",
+        "she shall yet behold thy glory,",
+        "when thou comest back to reign:",
+        "Christ is coming! Christ is coming!",
+        "Let each heart repeat the strain."
+      ],
+      [
+        "Long thine exiles have been pining,",
+        "far from rest, and home, and thee:",
+        "but, in heav'nly vestures shining,",
+        "they their loving Lord shall see:",
+        "Christ is coming! Christ is coming!",
+        "Haste the joyous jubilee."
+      ],
+      [
+        "With that blessed hope before us,",
+        "let no harp remain unstrung;",
+        "let the mighty advent chorus",
+        "onward roll from tongue to tongue:",
+        "\"Christ is coming! Christ is coming!",
+        "Come, Lord Jesus, quickly come!\""
+      ]
+    ],
+    "stanza_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "refrain": null,
+    "refrain_after_each_stanza": false,
+    "notes": "Text from the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf. Credit as printed: John Ross Macduff, 1853 / NEANDER 8.7.8.7.8.7. Joachim Neander, 1680; alt. 1990. Syllable hyphens in the music underlay are joined into words. The credit line shows no copyright notice on the text. The 1990 alteration is credited with the tune only. Trinity Hymnal (1990) no. 324 (https://hymnary.org/hymn/TH1990/324). Background: Macduff (born 1818) was a Church of Scotland parish minister and devotional writer; his hymns appeared in Altar Stones, 1853. The hymn draws on creation's groaning (Romans 8:19-23) and the blessed hope (Titus 2:13)."
   },
   {
     "number": 335,
@@ -10040,6 +10172,35 @@
     "refrain": null,
     "refrain_after_each_stanza": false,
     "notes": "Text from the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/07/8.2.26Bulletin-pm-6x9-1.pdf. Credit as printed: Christian F. Gellert, 1757 / Tr. by J. D. Lang, 1826 || JESUS, MEINE ZUVERSICHT 7.8.7.8.7.7. / Johann Crüger, 1653; arr.. Syllable hyphens in the music underlay are joined into words. The credit line shows no copyright notice on the text."
+  },
+  {
+    "number": 707,
+    "title": "Jesus, I My Cross Have Taken",
+    "section": null,
+    "author": "Henry Francis Lyte",
+    "translator": null,
+    "composer": "Attributed to Wolfgang Amadeus Mozart; arr. in The Christian Lyre (1831)",
+    "tune": "ELLESDIE",
+    "tune_book": "1990 Trinity Hymnal",
+    "alt_tunes": [
+      {
+        "tune": "BETHANY",
+        "composer": "Henry Thomas Smart (1867)",
+        "meter": "8.7.8.7.D.",
+        "book": null,
+        "number": null,
+        "source_url": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf"
+      }
+    ],
+    "year_text": "1824, 1833; alt. 1990",
+    "public_domain": false,
+    "copyright_note": "Alt. 1990",
+    "source_url": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf",
+    "stanzas": [],
+    "stanza_numbers": [],
+    "refrain": null,
+    "refrain_after_each_stanza": false,
+    "notes": "The words are under copyright and are not stored in Hark. The page shows the bulletin page as printed in the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf. Credit as printed: Henry F. Lyte, 1824, 1833; Alt.1990 / BETHANY (Smart), aka CRUCIFER, 8.7.8.7.D. Henry Thomas Smart (1867). The credit line shows a text alteration dated 1990, with no copyright symbol. It is treated as under copyright because the altered wording is dated 1990. Lyte's original words are older and in the public domain, but they are not the wording printed here. Trinity Hymnal (1990) no. 707 sets these words to ELLESDIE (https://hymnary.org/hymn/TH1990/707); Faith's bulletin prints BETHANY. Background: Lyte (1793-1847), born near Kelso, was a Church of England minister. The hymn takes up Jesus' call to deny self and take up the cross (Mark 8:34)."
   },
   {
     "number": 708,

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hark.theweightofglory.com/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://hark.theweightofglory.com/hymn/1/</loc>
@@ -445,12 +445,20 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
+    <loc>https://hark.theweightofglory.com/hymn/318/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://hark.theweightofglory.com/hymn/319/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://hark.theweightofglory.com/hymn/322/</loc>
     <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://hark.theweightofglory.com/hymn/324/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://hark.theweightofglory.com/hymn/335/</loc>
@@ -807,6 +815,10 @@
   <url>
     <loc>https://hark.theweightofglory.com/hymn/706/</loc>
     <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://hark.theweightofglory.com/hymn/707/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://hark.theweightofglory.com/hymn/708/</loc>

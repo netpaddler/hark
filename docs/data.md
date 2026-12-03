@@ -27,7 +27,7 @@ The first three entries are a seed from the git history of `data/hymns.json`. Th
 ## Fields
 These are the requested fields plus one extra, `stanza_numbers`. It gives the hymnal's stanza number for each entry in `stanzas`. It matters for no. 196, where only stanzas 1 and 4 are given. Stanza numbers and "[Refrain]" markers have been removed from the lines. `refrain` is printed once. `refrain_after_each_stanza` is true wherever the source marks the refrain as repeated.
 
-A hymn sung to more than one tune has `alt_tunes`, a list of `{ tune, composer, meter, book, number, source_url }`, and `tune_book`, the book that sets it to its main `tune`. The page then names every tune with its book, as in "WINCHESTER NEW (1990 Trinity Hymnal) · also sung to MARYTON (1961 Trinity Hymnal)". Nos. 99 and 578 have these now. No. 578 is set to ALL SAINTS NEW in the 1990 Trinity Hymnal, but the Nov 22, 2026 evening bulletin prints MINSTREL BOY.
+A hymn sung to more than one tune has `alt_tunes`, a list of `{ tune, composer, meter, book, number, source_url }`, and `tune_book`, the book that sets it to its main `tune`. The page then names every tune with its book, as in "WINCHESTER NEW (1990 Trinity Hymnal) · also sung to MARYTON (1961 Trinity Hymnal)". Nos. 99, 318, 578, and 707 have these now. No. 578 is set to ALL SAINTS NEW in the 1990 Trinity Hymnal, but the Nov 22, 2026 evening bulletin prints MINSTREL BOY. The Nov 29, 2026 evening bulletin prints HELMSLEY for no. 318 (the hymnal has HOLYWOOD) and BETHANY for no. 707 (the hymnal has ELLESDIE).
 
 ## Sources
 1. **hymnary.org Trinity Hymnal (1990) instance pages**, `https://hymnary.org/hymn/TH1990/N`. These supplied the full text, stanza order, author, translator, tune, composer and copyright lines.
@@ -114,7 +114,7 @@ File: `data/themes.json`. These tags do not change the hymn lines in `data/hymns
 `seasons` and `topics` name each group. Each has an `id` and a `title`. `hymns` is keyed by hymnal number. Each hymn lists `seasons` and `topics` by those ids.
 
 Seasons follow the hymnal `section`, then the text:
-- Advent: `section` is Advent.
+- Advent: `section` is Advent. Nos. 318 and 324 are also tagged Advent: they are Second Coming hymns with no section here, sung on the First Sunday of Advent, 2026.
 - Christmas: `section` is Christmas. That includes no. 162, which this file labels Christmas.
 - Epiphany: the words tell of the star, the wise men, or the child shown to the nations. Those hymns also keep Christmas, because that is their section here.
 - All Year: nos. 108, 401, and 559. Their sections are God's Work: His Decrees, The Church: Evening, and The Christian Life: Obedience. All Year is listed after Epiphany.

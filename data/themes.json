@@ -1459,6 +1459,36 @@
         "all-year"
       ],
       "topics": []
+    },
+    "318": {
+      "seasons": [
+        "advent"
+      ],
+      "topics": [
+        "second-coming",
+        "king",
+        "joy"
+      ]
+    },
+    "324": {
+      "seasons": [
+        "advent"
+      ],
+      "topics": [
+        "second-coming",
+        "longing",
+        "king",
+        "peace"
+      ]
+    },
+    "707": {
+      "seasons": [
+        "all-year"
+      ],
+      "topics": [
+        "trust-trials",
+        "contentment"
+      ]
     }
   }
 }
