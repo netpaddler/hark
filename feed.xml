@@ -6,7 +6,21 @@
     <atom:link href="https://hark.theweightofglory.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hymns added to Hark.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Added recordings of Nos. 318, 324, and 707 from the November 29 evening service.</title>
+      <link>https://hark.theweightofglory.com/#/whats-new</link>
+      <guid isPermaLink="false">https://hark.theweightofglory.com/#/whats-new/2026-12-03/undefined</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Added recordings of Nos. 318, 324, and 707 from the November 29 evening service.</p>]]></description>
+    </item>
+    <item>
+      <title>Added No. 318, &quot;Lo! He Comes with Clouds Descending&quot;, No. 324, &quot;Christ Is Coming!&quot;, and No. 707, &quot;Jesus, I My Cross Have Taken&quot;, sung at the evening service on November 29, the First Sunday of Advent. The words of No. 707 are under copyright, so it shows the bulletin page.</title>
+      <link>https://hark.theweightofglory.com/#/whats-new</link>
+      <guid isPermaLink="false">https://hark.theweightofglory.com/#/whats-new/2026-11-29/318</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Added No. 318, &quot;Lo! He Comes with Clouds Descending&quot;, No. 324, &quot;Christ Is Coming!&quot;, and No. 707, &quot;Jesus, I My Cross Have Taken&quot;, sung at the evening service on November 29, the First Sunday of Advent. The words of No. 707 are under copyright, so it shows the bulletin page.</p><ul><li><a href="https://hark.theweightofglory.com/#/hymn/318">318. Lo! He Comes with Clouds Descending</a></li><li><a href="https://hark.theweightofglory.com/#/hymn/324">324. Christ Is Coming!</a></li><li><a href="https://hark.theweightofglory.com/#/hymn/707">707. Jesus, I My Cross Have Taken</a></li></ul>]]></description>
+    </item>
     <item>
       <title>Removed the Auto play all setting. Songs now play through the list you started and then stop.</title>
       <link>https://hark.theweightofglory.com/#/whats-new</link>

@@ -545,6 +545,13 @@
   "width": 900,
   "height": 1350
  },
+ "318": {
+  "src": "bulletins/318.webp",
+  "pdf": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf",
+  "page": 6,
+  "width": 900,
+  "height": 1350
+ },
  "319": {
   "src": "bulletins/319.webp",
   "pdf": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2021/10/10.10.21Bulletin-am.pdf",
@@ -556,6 +563,13 @@
   "src": "bulletins/322.webp",
   "pdf": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/09/9.20.26Bulletin-pm-6x9-1.pdf",
   "page": 10,
+  "width": 900,
+  "height": 1350
+ },
+ "324": {
+  "src": "bulletins/324.webp",
+  "pdf": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf",
+  "page": 4,
   "width": 900,
   "height": 1350
  },
@@ -1158,6 +1172,13 @@
   "src": "bulletins/706.webp",
   "pdf": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/07/8.2.26Bulletin-pm-6x9-1.pdf",
   "page": 11,
+  "width": 900,
+  "height": 1350
+ },
+ "707": {
+  "src": "bulletins/707.webp",
+  "pdf": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/11/11.29.26Bulletin-pm-6x9-1.pdf",
+  "page": 9,
   "width": 900,
   "height": 1350
  },

@@ -91,7 +91,7 @@ function group(label) {
 }
 
 test("loads the Trinity Hymnal hymns in number order", () => {
-  assert.equal(hymns.length, 204);
+  assert.equal(hymns.length, 207);
   const numbers = hymns.map((hymn) => hymn.number);
   assert.deepEqual([...numbers].sort((a, b) => a - b), numbers, "hymns are in number order");
   assert.equal(new Set(numbers).size, numbers.length, "no number appears twice");
@@ -106,7 +106,7 @@ test("loads the Trinity Hymnal hymns in number order", () => {
     [801],
   );
   assert.deepEqual(numbers.slice(0, 6), [1, 2, 4, 5, 6, 9]);
-  assert.deepEqual(numbers.slice(-4), [706, 708, 719, 801]);
+  assert.deepEqual(numbers.slice(-4), [707, 708, 719, 801]);
   assert.deepEqual(listSections(hymns), [
     "Advent",
     "Christmas",
@@ -137,7 +137,7 @@ test("a song that is not in the Trinity Hymnal shows no hymn number", () => {
   // Its filing number is not a hymnal number, so a number search does not find it.
   assert.deepEqual(filterHymns(hymns, "801"), []);
   assert.deepEqual(searchTarget(hymns, "801"), { hash: "#/", query: "801" });
-  assert.deepEqual(filterHymns(hymns, "80").map((hymn) => hymn.number), [80, 300, 453, 580]);
+  assert.deepEqual(filterHymns(hymns, "80").map((hymn) => hymn.number), [80, 300, 324, 453, 580]);
   assert.deepEqual(filterHymns(hymns, "gladdening light").map((hymn) => hymn.number), [801]);
   assert.ok(filterHymns(hymns, "keble").some((hymn) => hymn.number === 801));
 
@@ -182,7 +182,7 @@ test("sections and copyright flags stay intact", () => {
   // A hymn whose words are under copyright is added with its details and the
   // bulletin picture, and no stanza text is stored for it.
   const withheld = hymns.filter((hymn) => isWithheld(hymn));
-  assert.equal(withheld.length, 42);
+  assert.equal(withheld.length, 43);
   for (const number of [5, 36, 46, 53, 103, 125, 168, 239, 257, 305, 363, 415, 469, 660, 689, 703, 719]) {
     assert.equal(isWithheld(byNumber.get(number)), true, String(number));
   }
@@ -253,7 +253,7 @@ test("title index is alphabetical and ignores a leading article", () => {
 
 test("author index files people by surname and keeps translators", () => {
   const all = groups();
-  assert.equal(all.length, 160);
+  assert.equal(all.length, 163);
   assert.deepEqual(group("Rodigast, Samuel").hymns.map((item) => item.hymn.number), [108]);
   assert.deepEqual(group("Ken, Thomas").hymns.map((item) => item.hymn.number), [401]);
   assert.deepEqual(group("Waring, Anna Laetitia").hymns.map((item) => item.hymn.number), [559]);
@@ -268,7 +268,7 @@ test("author index files people by surname and keeps translators", () => {
   );
   assert.deepEqual(
     group("Wesley, Charles").hymns.map((item) => item.hymn.number),
-    [164, 196, 203, 290, 305, 310, 455, 508],
+    [164, 196, 203, 290, 305, 310, 318, 455, 508],
   );
   assert.equal(group("Moultrie, Gerard (para.)").label.endsWith("(para.)"), true);
   assert.deepEqual(
@@ -373,7 +373,7 @@ test("every hymn has a season and every theme tag is a real hymn", () => {
   for (const number of [108, 401, 559]) assert.ok(allYear.includes(number), String(number));
   // Bulletin hymns land here until someone sorts them into a season.
   assert.ok(allYear.includes(15) && allYear.includes(691));
-  assert.equal(allYear.length, 174);
+  assert.equal(allYear.length, 175);
 });
 
 test("every recording belongs to a hymn that is in the book", () => {
@@ -385,8 +385,8 @@ test("every recording belongs to a hymn that is in the book", () => {
 });
 
 test("Faith Presbyterian recordings stay out of the hymn file and sort newest first", () => {
-  assert.equal(Object.keys(recordings).length, 174);
-  assert.equal(Object.values(recordings).reduce((sum, items) => sum + items.length, 0), 419);
+  assert.equal(Object.keys(recordings).length, 177);
+  assert.equal(Object.values(recordings).reduce((sum, items) => sum + items.length, 0), 422);
   assert.equal(faithRecordings(recordings, 108)[0].dateSort, "2025-12-14");
   assert.equal(faithRecordings(recordings, 401).length, 1);
   assert.equal(faithRecordings(recordings, 559)[0].dateSort, "2026-07-19");
@@ -1312,7 +1312,7 @@ test("bulletin hymns keep the printed words, and fully copyrighted ones show onl
   assert.equal(byNumber.get(647).stanzas[2][2], "my never-failing treas'ry filled");
 
   const linked = hymns.filter((hymn) => faithBulletin(hymn));
-  assert.equal(linked.length, 169);
+  assert.equal(linked.length, 172);
   for (const hymn of hymns) {
     const bulletin = faithBulletin(hymn);
     if (!bulletin) {
@@ -1638,7 +1638,9 @@ test("welcome features only hymns whose words are shown whole, and never a withh
   assert.equal(advent.kind, "season");
   assert.equal(advent.theme.title, "Advent");
   assert.equal(advent.upcoming, null);
-  for (const pick of advent.hymns) assert.equal(pick.hymn.section, "Advent");
+  // Nos. 318 and 324 sit with the Second Coming in the hymnal and are tagged
+  // Advent for their words.
+  for (const pick of advent.hymns) assert.ok(pick.hymn.section === "Advent" || [318, 324].includes(pick.hymn.number), String(pick.hymn.number));
   // No. 196 has stanzas left out for copyright. It stays in the Advent list
   // and is not put on the welcome page.
   assert.equal(canFeature(byNumber.get(196)), false);
@@ -2031,7 +2033,7 @@ test("the RSS feed is generated from the changelog", () => {
   assert.match(appSource, /Subscribe \(RSS\)/);
   assert.match(appSource, /#\/whats-new/);
   const sw = readFileSync(new URL("../sw.js", import.meta.url), "utf8");
-  assert.match(sw, /const CACHE = "hark-v74";/);
+  assert.match(sw, /const CACHE = "hark-v75";/);
   assert.ok(sw.includes('"./changelog.js"'));
   assert.ok(sw.includes('"./data/changelog.json"'));
   assert.ok(sw.includes('"./feed.xml"'));
@@ -2220,9 +2222,9 @@ test("play all keeps caption ends and every song still stops", () => {
     counts[def.id] = themeTracks({ hymns, themes, recordings, themeId: def.id }).length;
   }
   assert.equal(counts.christmas, 20);
-  assert.equal(counts.advent, 5);
+  assert.equal(counts.advent, 7);
   assert.equal(counts.epiphany, 4);
-  assert.equal(counts["all-year"], 107);
+  assert.equal(counts["all-year"], 108);
   const christmas = themeTracks({ hymns, themes, recordings, themeId: "christmas" });
   assert.ok(christmas.every((track) => track.trustworthy && track.end > track.start));
   assert.equal(new Set(christmas.map((track) => track.number)).size, christmas.length);
@@ -2762,7 +2764,7 @@ test("a hymn sung to two tunes names both, each with its book", () => {
   assert.deepEqual(altTunes({}), []);
   assert.deepEqual(altTunes(null), []);
   for (const other of hymns) {
-    if (other.number !== 99 && other.number !== 578) assert.deepEqual(altTunes(other), [], String(other.number));
+    if (![99, 318, 578, 707].includes(other.number)) assert.deepEqual(altTunes(other), [], String(other.number));
   }
 });
 
@@ -2930,6 +2932,21 @@ test("the player frame can enter picture in picture and keeps a plain, visible s
     assert.doesNotMatch(body, /transform\s*:|display\s*:\s*none|opacity\s*:\s*0\s*;|visibility\s*:\s*hidden/);
   }
   assert.doesNotMatch(css, /\.song-bar\s*\{[^}]*transform/);
+});
+
+test("the November 29, 2026 evening hymns keep their words, tunes, and copyright state", () => {
+  assert.equal(byNumber.get(318).stanzas.length, 5);
+  assert.equal(byNumber.get(318).tune, "HOLYWOOD");
+  assert.deepEqual(altTunes(byNumber.get(318)).map((item) => item.tune), ["HELMSLEY"]);
+  assert.equal(byNumber.get(324).stanzas.length, 4);
+  assert.equal(byNumber.get(324).tune, "NEANDER");
+  assert.equal(isWithheld(byNumber.get(707)), true);
+  assert.deepEqual(byNumber.get(707).stanzas, []);
+  assert.deepEqual(altTunes(byNumber.get(707)).map((item) => item.tune), ["BETHANY"]);
+  for (const number of [318, 324, 707]) {
+    assert.ok(bulletinImages[String(number)], String(number));
+    assert.equal(faithRecordings(recordings, number).length, 1, String(number));
+  }
 });
 
 test("no. 578 keeps the bulletin words, the hymnal tune, and the tune Faith sang", () => {

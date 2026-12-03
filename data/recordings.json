@@ -4458,5 +4458,44 @@
       "end_seconds": 4926,
       "end_source": "audio"
     }
+  ],
+  "324": [
+    {
+      "label": "Sunday Evening Worship, Nov 29, 2026, congregation",
+      "video_title": "Sunday Evening Worship - November 29, 2026",
+      "video_date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=QcfU8rRA07Q&t=714s",
+      "start_seconds": 714,
+      "confidence": "medium",
+      "notes": "Sung to NEANDER. This video was timed without auto captions, so the times come from a local transcript of the audio (faster-whisper) and the sound level. Starts at the spoken announcement: Let's sing now, Christ is coming number 324. The end is where the music stops, just before the congregation is asked to be seated.",
+      "end_seconds": 872,
+      "end_source": "audio"
+    }
+  ],
+  "318": [
+    {
+      "label": "Sunday Evening Worship, Nov 29, 2026, congregation",
+      "video_title": "Sunday Evening Worship - November 29, 2026",
+      "video_date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=QcfU8rRA07Q&t=965s",
+      "start_seconds": 965,
+      "confidence": "medium",
+      "notes": "Sung before the Scripture reading. This video was timed without auto captions, so the times come from a local transcript of the audio (faster-whisper) and the sound level. Starts at the spoken announcement: Ordinarily we remain seated for this third hymn, but I'm going to have to ask you to stand. The end is where the music stops, just before the congregation is asked to be seated.",
+      "end_seconds": 1322,
+      "end_source": "audio"
+    }
+  ],
+  "707": [
+    {
+      "label": "Sunday Evening Worship, Nov 29, 2026, congregation",
+      "video_title": "Sunday Evening Worship - November 29, 2026",
+      "video_date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=QcfU8rRA07Q&t=4085s",
+      "start_seconds": 4085,
+      "confidence": "medium",
+      "notes": "Closing hymn, just before the benediction. This video was timed without auto captions, so the times come from a local transcript of the audio (faster-whisper) and the sound level. Starts at the spoken announcement: Well, our sermon calls us to deny ourselves, to take up our cross. Let's stand and sing Jesus, I My Cross Have Taken. The end is where the music stops, just before the benediction.",
+      "end_seconds": 4326,
+      "end_source": "audio"
+    }
   ]
 }

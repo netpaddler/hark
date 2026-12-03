@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-03",
+    "hymns": [],
+    "note": "Added recordings of Nos. 318, 324, and 707 from the November 29 evening service."
+  },
+  {
+    "date": "2026-11-29",
+    "hymns": [
+      318,
+      324,
+      707
+    ],
+    "note": "Added No. 318, \"Lo! He Comes with Clouds Descending\", No. 324, \"Christ Is Coming!\", and No. 707, \"Jesus, I My Cross Have Taken\", sung at the evening service on November 29, the First Sunday of Advent. The words of No. 707 are under copyright, so it shows the bulletin page."
+  },
+  {
     "date": "2026-11-24",
     "hymns": [],
     "note": "Removed the Auto play all setting. Songs now play through the list you started and then stop."
