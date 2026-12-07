@@ -3978,6 +3978,24 @@
     "notes": "Retrieved via Internet Archive Wayback Machine snapshot of this hymnary.org Trinity Hymnal (1990) instance page; live hymnary.org blocked automated fetches. Text marked 'mod.' in the hymnal (e.g. stanza 3 'before Your grace'). The tune arrangement is copyright 1919 Stainer & Bell; the text is public domain. Section 'Christmas' inferred from hymn order (199-233) between the Advent hymns and 234 ('His Life'); not checked against the printed table of contents."
   },
   {
+    "number": 230,
+    "title": "Thou Who Wast Rich beyond All Splendor",
+    "section": "Christmas",
+    "author": "Frank Houghton",
+    "translator": null,
+    "composer": "French carol melody; arr. Charles H. Kitson (1930)",
+    "tune": "QUELLE EST CETTE ODEUR AGREABLE",
+    "year_text": null,
+    "public_domain": false,
+    "copyright_note": "Text © OMF International",
+    "source_url": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/12/12.6.26Bulletin-am-6x9-1.pdf",
+    "stanzas": [],
+    "stanza_numbers": [],
+    "refrain": null,
+    "refrain_after_each_stanza": false,
+    "notes": "The words are under copyright and are not stored in Hark. The page shows the bulletin page as printed in the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/12/12.6.26Bulletin-am-6x9-1.pdf. Credit as printed: Frank Houghton, 1894-1972 / QUELLE EST CETTE ODEUR AGREABLE 9.8.9.8.9.8. French carol melody, arr. by Charles H. Kitson, 1930. The bulletin prints no copyright line. The copyright line is from hymnary.org (https://hymnary.org/text/thou_who_wast_rich_beyond_all_splendor); its Trinity Hymnal page (https://hymnary.org/hymn/TH1990/230) names CMF International (IHQ) Ltd. instead. Background: Houghton (1894-1972) was an Anglican missionary with the China Inland Mission, later bishop of East Szechwan and the mission's general director. According to an account from Carl Stam, great-nephew of John and Betty Stam, the missionaries killed in China in December 1934, Houghton shaped 2 Corinthians 8:9 into this hymn while travelling over the mountains of Szechwan afterwards (https://placefortruth.org/frank-houghton-eager-to-glorify-god/). Its three stanzas move from the Son's poverty (2 Corinthians 8:9), to the one who is God becoming man to raise sinners (Philippians 2:6-8; John 1:14), to worship and a prayer that Emmanuel, dwelling within us, would shape us (Matthew 1:23; Ephesians 3:17). Section 'Christmas' follows hymn order (199-233)."
+  },
+  {
     "number": 235,
     "title": "All Glory, Laud, and Honor",
     "section": null,

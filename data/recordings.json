@@ -4497,5 +4497,18 @@
       "end_seconds": 4326,
       "end_source": "audio"
     }
+  ],
+  "230": [
+    {
+      "label": "Sunday Morning Worship, Dec 6, 2026, congregation",
+      "video_title": "Sunday Morning Worship - December 6, 2026",
+      "video_date": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=GVVbXUevjVU&t=1259s",
+      "start_seconds": 1259,
+      "confidence": "medium",
+      "notes": "Sung after the declaration of pardon. Starts at the spoken announcement in the auto captions: Let's now consider and declare together all that Christ gave in order to come and save us, as we stand and we sing hymn 230. The captions garble the singing, so the end comes from the sound level: the music fades out just before the minister says Let's continue our worship, about 1472.",
+      "end_seconds": 1471,
+      "end_source": "audio"
+    }
   ]
 }
