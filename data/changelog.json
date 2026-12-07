@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-07",
+    "hymns": [],
+    "note": "Added a recording of No. 230, \"Thou Who Wast Rich beyond All Splendor\", from the December 6 morning service."
+  },
+  {
+    "date": "2026-12-06",
+    "hymns": [
+      230
+    ],
+    "note": "Added No. 230, \"Thou Who Wast Rich beyond All Splendor\", sung at the morning service on December 6, the Second Sunday of Advent. Its words are under copyright, so it shows the bulletin page."
+  },
+  {
     "date": "2026-12-03",
     "hymns": [],
     "note": "Added recordings of Nos. 318, 324, and 707 from the November 29 evening service."
