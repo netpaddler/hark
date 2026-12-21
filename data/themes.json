@@ -1500,6 +1500,26 @@
         "grace",
         "king"
       ]
+    },
+    "215": {
+      "seasons": [
+        "christmas"
+      ],
+      "topics": [
+        "angels",
+        "joy",
+        "incarnation"
+      ]
+    },
+    "802": {
+      "seasons": [
+        "christmas"
+      ],
+      "topics": [
+        "incarnation",
+        "light",
+        "angels"
+      ]
     }
   }
 }
