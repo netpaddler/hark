@@ -3354,6 +3354,51 @@
     "notes": "Retrieved via Internet Archive Wayback Machine snapshot of this hymnary.org Trinity Hymnal (1990) instance page; live hymnary.org blocked automated fetches. Refrain marked '(Refrain)' in the source after stanzas 2 and 3. The arrangement (1937) may be under copyright; the text is public domain. Section 'Christmas' inferred from hymn order (199-233) between the Advent hymns and 234 ('His Life'); not checked against the printed table of contents."
   },
   {
+    "number": 215,
+    "title": "While by the Sheep We Watched at Night",
+    "section": "Christmas",
+    "author": "German carol",
+    "translator": "Anonymous",
+    "composer": "Traditional German melody; arr. Hugo Jüngst (ca. 1890)",
+    "tune": "JUNGST",
+    "year_text": null,
+    "public_domain": true,
+    "copyright_note": null,
+    "source_url": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/12/12.20.26Bulletin-pm-6x9-1.pdf",
+    "stanzas": [
+      [
+        "While by the sheep we watched at night,",
+        "glad tidings brought an angel bright."
+      ],
+      [
+        "There shall be born, so he did say,",
+        "in Bethlehem a child today."
+      ],
+      [
+        "There shall the child lie in a stall,",
+        "this child who shall redeem us all."
+      ],
+      [
+        "This gift of God we'll cherish well,",
+        "that ever joy our hearts shall fill."
+      ]
+    ],
+    "stanza_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "refrain": [
+      "How great our joy! Great our joy!",
+      "Joy, joy, joy! Joy, joy, joy!",
+      "Praise we the Lord in heav'n on high!",
+      "Praise we the Lord in heav'n on high!"
+    ],
+    "refrain_after_each_stanza": true,
+    "notes": "Text from the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/12/12.20.26Bulletin-pm-6x9-1.pdf, sung at the evening service on December 20, 2026. Credit as printed: German carol, trans. anon. / JUNGST Irreg., traditional German melody, arr. by Hugo Jüngst, ca. 1890. The bulletin shows no copyright notice. Trinity Hymnal (1990) no. 215 (https://hymnary.org/hymn/TH1990/215) lists the translator as anonymous; hymnary.org's text page (https://hymnary.org/text/while_by_my_sheep_i_watched_at_night) calls it a traditional German carol, marks it Public Domain, and credits the English version in other hymnals to Theodore Baker (1851-1934). Refrain printed once, repeated after each stanza as the music shows (the original has an echo on the refrain). Background: a shepherds' carol that retells Luke 2:8-12 as the shepherds' own report, and turns to joy in the gift of God (1 Peter 1:8, Isaiah 12:3). Stanza 3 points to the manger and to redemption: the child lies in a stall so that he may redeem us all (Luke 2:12, Matthew 1:21). Stanza 4 is the response of the redeemed, who treasure the gift (Luke 2:19). A Christmas hymn for Advent's last Sunday."
+  },
+  {
     "number": 216,
     "title": "Infant Holy, Infant Lowly",
     "section": "Christmas",
@@ -10328,5 +10373,47 @@
     "refrain": null,
     "refrain_after_each_stanza": false,
     "notes": "Not in the Trinity Hymnal. The number 801 is only this song's place in Hark, after the hymnal's last hymn, 742, and it is not shown as a hymnal number. Text from the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/09/9.13.26Bulletin-pm-6x9-1.pdf. Credit: Greek hymn of the 3rd century or earlier. Trans. by Rev. John Keble (1791-1866). Tune SEBASTE, John Stainer (1840-1901). This is the Phos Hilaron in Keble's translation, first published in 1834. The date is from standard sources; the bulletin gives only Keble's life dates. The bulletin prints the words as a music underlay in free rhythm, without stanza numbers. The three stanzas and the line breaks follow Keble's poem. Syllable hyphens in the music underlay are joined into words. The sung Amen at the close is not shown. The credit line shows no copyright notice on the text or the tune."
+  },
+  {
+    "number": 802,
+    "title": "Break Forth, O Beauteous Heavenly Light",
+    "section": null,
+    "author": "Johann Rist",
+    "translator": "John Troutbeck; A. T. Russell",
+    "composer": "Johann Schop (1641); harm. Johann Sebastian Bach (1734)",
+    "tune": "ERMUNTRE DICH",
+    "year_text": "1641; tr. 1851, 1873",
+    "public_domain": true,
+    "copyright_note": null,
+    "source_url": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/12/12.20.26Bulletin-pm-6x9-1.pdf",
+    "stanzas": [
+      [
+        "Break forth, O beauteous heav'nly light,",
+        "and usher in the morning;",
+        "O shepherds, shrink not with affright,",
+        "but hear the angel's warning.",
+        "This Child, now weak in infancy,",
+        "our confidence and joy shall be;",
+        "the pow'r of Satan breaking,",
+        "our peace eternal making."
+      ],
+      [
+        "Break forth, O beauteous heav'nly light,",
+        "to herald our salvation;",
+        "He stoops to earth, the God of might,",
+        "our hope and expectation.",
+        "He comes in human flesh to dwell,",
+        "our God with us, Immanuel;",
+        "the night of darkness ending,",
+        "our fallen race befriending."
+      ]
+    ],
+    "stanza_numbers": [
+      1,
+      2
+    ],
+    "refrain": null,
+    "refrain_after_each_stanza": false,
+    "notes": "Not in the Trinity Hymnal. The number 802 is only this song's place in Hark, after the hymnal's last hymn, 742, and it is not shown as a hymnal number. Text from the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/12/12.20.26Bulletin-pm-6x9-1.pdf, sung at the evening service on December 20, 2026. Credit as printed: Words, Johann Rist, st. 1, 1641; tr. John Troutbeck, 1873; st. 2, A. T. Russell, 1851. Music, Johann Schop, 1641; harm. Johann Sebastian Bach, 1734. Tune ERMUNTRE DICH, 8.7.8.7.8.8.7.7. The credit line shows no copyright notice. Syllable hyphens in the music underlay are joined into words; the bulletin prints two stanzas. Background (not checked against a second source beyond the bulletin credit): Bach used this chorale in his Christmas Oratorio, the date 1734 in the credit being the year of that work. The hymn rests on Luke 2:8-14 (the angel tells the shepherds not to fear), Isaiah 9:2 (light for those in darkness), and Matthew 1:23 (Immanuel). Stanza 1 sets the child's weakness against Satan's defeat (Genesis 3:15, Hebrews 2:14); stanza 2 says that the God of might stoops to earth in flesh (John 1:14, Philippians 2:6-8)."
   }
 ]

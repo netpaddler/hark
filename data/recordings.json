@@ -4510,5 +4510,31 @@
       "end_seconds": 1471,
       "end_source": "audio"
     }
+  ],
+  "802": [
+    {
+      "label": "Sunday Evening Worship, Dec 20, 2026, congregation",
+      "video_title": "Sunday Evening Worship - December 20, 2026",
+      "video_date": "2026-12-20",
+      "url": "https://www.youtube.com/watch?v=OIXre3k36bU&t=990s",
+      "start_seconds": 990,
+      "confidence": "medium",
+      "notes": "Sung as a bonus hymn after the sermon's opening. Starts at the spoken announcement: We're sneaking in a bonus hymn this evening as your reward for making it through the snow. The transcript hears the first line, break forth, O beauteous, heavenly light, at about 1016 seconds. Two stanzas, with a pause in the sound at about 1073 seconds between them. This video was timed without auto captions, so the times come from a local transcript of the audio (faster-whisper) and the sound level. The end is where the singing stops, found from the sound level, and is approximate.",
+      "end_seconds": 1132,
+      "end_source": "audio"
+    }
+  ],
+  "215": [
+    {
+      "label": "Sunday Evening Worship, Dec 20, 2026, congregation",
+      "video_title": "Sunday Evening Worship - December 20, 2026",
+      "video_date": "2026-12-20",
+      "url": "https://www.youtube.com/watch?v=OIXre3k36bU&t=3502s",
+      "start_seconds": 3502,
+      "confidence": "medium",
+      "notes": "Closing hymn, just before the benediction. Starts at the spoken announcement: Let's stand now for our final hymn, number 215, while by the sheep we watched tonight. This video was timed without auto captions, so the times come from a local transcript of the audio (faster-whisper) and the sound level. The end is where the singing stops, found from the sound level, and is approximate.",
+      "end_seconds": 3634,
+      "end_source": "audio"
+    }
   ]
 }

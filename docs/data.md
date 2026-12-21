@@ -1,6 +1,6 @@
 # Hark: hymn data notes
 
-File: `data/hymns.json`. It holds the Trinity Hymnal (1990) hymns that Faith Presbyterian has sung, nos. 193-233 plus the hymns taken from the bulletins, and the song 801. See the bulletin sections below for how each kind is added.
+File: `data/hymns.json`. It holds the Trinity Hymnal (1990) hymns that Faith Presbyterian has sung, nos. 193-233 plus the hymns taken from the bulletins, and the songs 801 and 802. See the bulletin sections below for how each kind is added.
 
 ## Songs that are not in the Trinity Hymnal
 
@@ -9,6 +9,7 @@ The Trinity Hymnal (1990) ends at no. 742. A song Faith Presbyterian has sung th
 The page for such a song never names the Trinity Hymnal. `sourceWording` in `hymn-model.js` gives the lines that name a source: a hymnal hymn gets the Trinity Hymnal wording, and any other song gets its Faith Presbyterian bulletin, or no line when it has none. Do not write the hymnal's name into the page code.
 
 - 801 Hail, Gladdening Light. The Phos Hilaron in John Keble's 1834 translation, to John Stainer's SEBASTE, from the September 13, 2026 evening bulletin. Asked for by a reader in issue #52.
+- 802 Break Forth, O Beauteous Heavenly Light. Johann Rist's 1641 text (st. 1, tr. John Troutbeck, 1873; st. 2, A. T. Russell, 1851) to Johann Schop's ERMUNTRE DICH, harmonized by Bach, from the December 20, 2026 evening bulletin.
 
 ## Likes
 

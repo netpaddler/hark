@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-21",
+    "hymns": [],
+    "note": "Added recordings of No. 215 and \"Break Forth, O Beauteous Heavenly Light\" from the December 20 evening service."
+  },
+  {
+    "date": "2026-12-20",
+    "hymns": [
+      215,
+      802
+    ],
+    "note": "Added No. 215, \"While by the Sheep We Watched at Night\", and \"Break Forth, O Beauteous Heavenly Light\", both sung at the evening service on December 20, the Fourth Sunday of Advent."
+  },
+  {
     "date": "2026-12-07",
     "hymns": [],
     "note": "Added a recording of No. 230, \"Thou Who Wast Rich beyond All Splendor\", from the December 6 morning service."

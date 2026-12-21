@@ -91,7 +91,7 @@ function group(label) {
 }
 
 test("loads the Trinity Hymnal hymns in number order", () => {
-  assert.equal(hymns.length, 208);
+  assert.equal(hymns.length, 210);
   const numbers = hymns.map((hymn) => hymn.number);
   assert.deepEqual([...numbers].sort((a, b) => a - b), numbers, "hymns are in number order");
   assert.equal(new Set(numbers).size, numbers.length, "no number appears twice");
@@ -103,10 +103,10 @@ test("loads the Trinity Hymnal hymns in number order", () => {
   }
   assert.deepEqual(
     hymns.filter((hymn) => !inHymnal(hymn)).map((hymn) => hymn.number),
-    [801],
+    [801, 802],
   );
   assert.deepEqual(numbers.slice(0, 6), [1, 2, 4, 5, 6, 9]);
-  assert.deepEqual(numbers.slice(-4), [707, 708, 719, 801]);
+  assert.deepEqual(numbers.slice(-4), [708, 719, 801, 802]);
   assert.deepEqual(listSections(hymns), [
     "Advent",
     "Christmas",
@@ -253,7 +253,7 @@ test("title index is alphabetical and ignores a leading article", () => {
 
 test("author index files people by surname and keeps translators", () => {
   const all = groups();
-  assert.equal(all.length, 164);
+  assert.equal(all.length, 168);
   assert.deepEqual(group("Rodigast, Samuel").hymns.map((item) => item.hymn.number), [108]);
   assert.deepEqual(group("Ken, Thomas").hymns.map((item) => item.hymn.number), [401]);
   assert.deepEqual(group("Waring, Anna Laetitia").hymns.map((item) => item.hymn.number), [559]);
@@ -328,8 +328,8 @@ test("neighbors follow hymnal number", () => {
   assert.equal(neighbors(hymns, 108).prev.number, 103);
   assert.equal(neighbors(hymns, 162).prev.number, 157);
   assert.equal(neighbors(hymns, 227).next.number, 230);
-  assert.equal(neighbors(hymns, 719).next.number, 801, "the song with no hymnal number comes last");
-  assert.equal(neighbors(hymns, 801).next, null);
+  assert.equal(neighbors(hymns, 719).next.number, 801, "the songs with no hymnal number come last");
+  assert.equal(neighbors(hymns, 802).next, null);
   assert.equal(neighbors(hymns, 999).hymn, null);
 });
 
@@ -385,8 +385,8 @@ test("every recording belongs to a hymn that is in the book", () => {
 });
 
 test("Faith Presbyterian recordings stay out of the hymn file and sort newest first", () => {
-  assert.equal(Object.keys(recordings).length, 178);
-  assert.equal(Object.values(recordings).reduce((sum, items) => sum + items.length, 0), 423);
+  assert.equal(Object.keys(recordings).length, 180);
+  assert.equal(Object.values(recordings).reduce((sum, items) => sum + items.length, 0), 425);
   assert.equal(faithRecordings(recordings, 108)[0].dateSort, "2025-12-14");
   assert.equal(faithRecordings(recordings, 401).length, 1);
   assert.equal(faithRecordings(recordings, 559)[0].dateSort, "2026-07-19");
@@ -1312,7 +1312,7 @@ test("bulletin hymns keep the printed words, and fully copyrighted ones show onl
   assert.equal(byNumber.get(647).stanzas[2][2], "my never-failing treas'ry filled");
 
   const linked = hymns.filter((hymn) => faithBulletin(hymn));
-  assert.equal(linked.length, 173);
+  assert.equal(linked.length, 175);
   for (const hymn of hymns) {
     const bulletin = faithBulletin(hymn);
     if (!bulletin) {
@@ -2033,7 +2033,7 @@ test("the RSS feed is generated from the changelog", () => {
   assert.match(appSource, /Subscribe \(RSS\)/);
   assert.match(appSource, /#\/whats-new/);
   const sw = readFileSync(new URL("../sw.js", import.meta.url), "utf8");
-  assert.match(sw, /const CACHE = "hark-v76";/);
+  assert.match(sw, /const CACHE = "hark-v77";/);
   assert.ok(sw.includes('"./changelog.js"'));
   assert.ok(sw.includes('"./data/changelog.json"'));
   assert.ok(sw.includes('"./feed.xml"'));
@@ -2221,7 +2221,7 @@ test("play all keeps caption ends and every song still stops", () => {
   for (const def of [...themes.seasons, ...themes.topics]) {
     counts[def.id] = themeTracks({ hymns, themes, recordings, themeId: def.id }).length;
   }
-  assert.equal(counts.christmas, 21);
+  assert.equal(counts.christmas, 23);
   assert.equal(counts.advent, 7);
   assert.equal(counts.epiphany, 4);
   assert.equal(counts["all-year"], 108);
