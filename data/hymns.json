@@ -238,6 +238,54 @@
     "notes": "The words are under copyright and are not stored in Hark. The page shows the bulletin page as printed in the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2021/08/8.8.21Bulletin-am.pdf. Credit as printed: Psalm 22:23-26, 31 / The Psalter, 1912; alt. 1990, mod. / PARK STREET L.M.rep. / Frederick M. A. Venua, ca. 1810; arr. Copyright line as printed: alt. 1990, mod."
   },
   {
+    "number": 11,
+    "title": "Now Blessed Be the Lord Our God",
+    "section": null,
+    "author": "Scottish Psalter",
+    "translator": null,
+    "composer": "Spiritual; arr. Harry T. Burleigh (1939)",
+    "tune": "MCKEE",
+    "year_text": "1650; mod.",
+    "public_domain": true,
+    "copyright_note": null,
+    "source_url": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/12/12.27.26Bulletin-am-6x9-1.pdf",
+    "stanzas": [
+      [
+        "Now blessed be the Lord our God,",
+        "the God of Israel,",
+        "for He alone does wondrous works",
+        "in glory that excel."
+      ],
+      [
+        "His wide dominion shall extend",
+        "from sea to utmost sea,",
+        "and unto earth's remotest bounds",
+        "His peaceful rule shall be."
+      ],
+      [
+        "Yea, all the kings shall bow to Him,",
+        "His rule all nations hail;",
+        "He will regard the poor man's cry",
+        "when other helpers fail."
+      ],
+      [
+        "And blessed be His glorious name",
+        "to all eternity;",
+        "the whole earth let His glory fill.",
+        "Amen, so let it be."
+      ]
+    ],
+    "stanza_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "refrain": null,
+    "refrain_after_each_stanza": false,
+    "notes": "Text from the Faith Presbyterian Tacoma bulletin https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/12/12.27.26Bulletin-am-6x9-1.pdf, sung at the morning services on December 27, 2026 (the First Sunday after Christmas), during the offering. The bulletin prints no number; Trinity Hymnal (1990) no. 11 (https://hymnary.org/hymn/TH1990/11) is the same psalm setting: Psalm 72:8, 11, 12, 18, 19, Scottish Psalter, 1650, Mod., tune MCKEE C.M., arr. Harry T. Burleigh (1939), source Spiritual. The bulletin credit line shows no copyright notice on the text. Syllable hyphens in the music underlay are joined into words. The bulletin prints the four stanzas in the order given here (the hymnal page on hymnary.org lists the doxology stanza second). Background: the words are the 1650 Scottish Psalter's metrical version of Psalm 72, from which this church sings a selection of verses. Psalm 72 is headed 'Of Solomon' and is a prayer for the king, whose rule reaches the sea, the ends of the earth, and the cry of the poor, so the church has long read it as pointing to Christ (Luke 1:32-33, Matthew 2:11, Revelation 21:24). Stanzas 1 and 4 are the closing doxology of Book II of the Psalms (Psalm 72:18-19), which blesses the Lord who alone does wondrous works. Stanza 2 (Psalm 72:8) says his dominion runs from sea to sea; stanza 3 (Psalm 72:11-12) says kings bow to him and he hears the poor when other helpers fail (see Philippians 2:10-11, Psalm 34:6). Tune background from hymnary.org's MCKEE page (Psalter Hymnal Handbook, 1988): Burleigh arranged an African American spiritual melody in 1939 and named the tune for Elmer M. McKee, rector of St. George's Episcopal Church, New York, where Burleigh was baritone soloist from 1894 to 1946. Unsure: the bulletin's 'Mod.' is the hymnal's own light revision of the 1650 text, and no modernizer is named."
+  },
+  {
     "number": 15,
     "title": "Stand Up and Bless the Lord",
     "section": null,

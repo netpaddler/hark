@@ -1520,6 +1520,16 @@
         "light",
         "angels"
       ]
+    },
+    "11": {
+      "seasons": [
+        "christmas",
+        "epiphany"
+      ],
+      "topics": [
+        "king",
+        "proclaim"
+      ]
     }
   }
 }

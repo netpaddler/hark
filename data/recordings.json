@@ -4536,5 +4536,18 @@
       "end_seconds": 3634,
       "end_source": "audio"
     }
+  ],
+  "11": [
+    {
+      "label": "Sunday Morning Worship, Dec 27, 2026, congregation",
+      "video_title": "Sunday Morning Worship - December 27, 2026",
+      "video_date": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=xqhxWGMe6N4&t=2702s",
+      "start_seconds": 2702,
+      "confidence": "medium",
+      "notes": "Sung during the offering. Starts at the spoken announcement: As we present our gifts to God, let's stand and bless the Lord. The sound is quiet from about 2720 to 2729 seconds and the singing begins at about 2730. Four stanzas, and the singing stops at about 2843 seconds. This video was timed without auto captions, so the times come from a local transcript of the audio (faster-whisper) and the sound level. The transcript garbles the sung words, so the match rests on the announcement and the offering order in the bulletin. The end is approximate.",
+      "end_seconds": 2843,
+      "end_source": "audio"
+    }
   ]
 }
