@@ -91,7 +91,7 @@ function group(label) {
 }
 
 test("loads the Trinity Hymnal hymns in number order", () => {
-  assert.equal(hymns.length, 210);
+  assert.equal(hymns.length, 211);
   const numbers = hymns.map((hymn) => hymn.number);
   assert.deepEqual([...numbers].sort((a, b) => a - b), numbers, "hymns are in number order");
   assert.equal(new Set(numbers).size, numbers.length, "no number appears twice");
@@ -253,7 +253,7 @@ test("title index is alphabetical and ignores a leading article", () => {
 
 test("author index files people by surname and keeps translators", () => {
   const all = groups();
-  assert.equal(all.length, 168);
+  assert.equal(all.length, 169);
   assert.deepEqual(group("Rodigast, Samuel").hymns.map((item) => item.hymn.number), [108]);
   assert.deepEqual(group("Ken, Thomas").hymns.map((item) => item.hymn.number), [401]);
   assert.deepEqual(group("Waring, Anna Laetitia").hymns.map((item) => item.hymn.number), [559]);
@@ -324,7 +324,7 @@ test("neighbors follow hymnal number", () => {
   assert.equal(around.prev.number, 201);
   assert.equal(around.next.number, 204);
   assert.equal(neighbors(hymns, 1).prev, null, "1 is the lowest number held");
-  assert.equal(neighbors(hymns, 15).prev.number, 9);
+  assert.equal(neighbors(hymns, 15).prev.number, 11);
   assert.equal(neighbors(hymns, 108).prev.number, 103);
   assert.equal(neighbors(hymns, 162).prev.number, 157);
   assert.equal(neighbors(hymns, 227).next.number, 230);
@@ -356,7 +356,7 @@ test("every hymn has a season and every theme tag is a real hymn", () => {
     for (const number of users) assert.ok(numbers.has(number), `${id} lists ${number}`);
   }
   for (const key of Object.keys(themes.hymns)) assert.ok(numbers.has(Number(key)), key);
-  assert.deepEqual(hymnsInTheme(themes, "epiphany"), [206, 213, 218, 226]);
+  assert.deepEqual(hymnsInTheme(themes, "epiphany"), [11, 206, 213, 218, 226]);
   assert.ok(!hymnsInTheme(themes, "advent").includes(203));
   assert.ok(themesForHymn(themes, 203).some((item) => item.id === "incarnation"));
   assert.equal(findTheme(themes, "incarnation").title, "The Incarnation");
@@ -385,8 +385,8 @@ test("every recording belongs to a hymn that is in the book", () => {
 });
 
 test("Faith Presbyterian recordings stay out of the hymn file and sort newest first", () => {
-  assert.equal(Object.keys(recordings).length, 180);
-  assert.equal(Object.values(recordings).reduce((sum, items) => sum + items.length, 0), 425);
+  assert.equal(Object.keys(recordings).length, 181);
+  assert.equal(Object.values(recordings).reduce((sum, items) => sum + items.length, 0), 426);
   assert.equal(faithRecordings(recordings, 108)[0].dateSort, "2025-12-14");
   assert.equal(faithRecordings(recordings, 401).length, 1);
   assert.equal(faithRecordings(recordings, 559)[0].dateSort, "2026-07-19");
@@ -1312,7 +1312,7 @@ test("bulletin hymns keep the printed words, and fully copyrighted ones show onl
   assert.equal(byNumber.get(647).stanzas[2][2], "my never-failing treas'ry filled");
 
   const linked = hymns.filter((hymn) => faithBulletin(hymn));
-  assert.equal(linked.length, 175);
+  assert.equal(linked.length, 176);
   for (const hymn of hymns) {
     const bulletin = faithBulletin(hymn);
     if (!bulletin) {
@@ -2033,7 +2033,7 @@ test("the RSS feed is generated from the changelog", () => {
   assert.match(appSource, /Subscribe \(RSS\)/);
   assert.match(appSource, /#\/whats-new/);
   const sw = readFileSync(new URL("../sw.js", import.meta.url), "utf8");
-  assert.match(sw, /const CACHE = "hark-v77";/);
+  assert.match(sw, /const CACHE = "hark-v78";/);
   assert.ok(sw.includes('"./changelog.js"'));
   assert.ok(sw.includes('"./data/changelog.json"'));
   assert.ok(sw.includes('"./feed.xml"'));
@@ -2221,9 +2221,9 @@ test("play all keeps caption ends and every song still stops", () => {
   for (const def of [...themes.seasons, ...themes.topics]) {
     counts[def.id] = themeTracks({ hymns, themes, recordings, themeId: def.id }).length;
   }
-  assert.equal(counts.christmas, 23);
+  assert.equal(counts.christmas, 24);
   assert.equal(counts.advent, 7);
-  assert.equal(counts.epiphany, 4);
+  assert.equal(counts.epiphany, 5);
   assert.equal(counts["all-year"], 108);
   const christmas = themeTracks({ hymns, themes, recordings, themeId: "christmas" });
   assert.ok(christmas.every((track) => track.trustworthy && track.end > track.start));

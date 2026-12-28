@@ -41,6 +41,13 @@
   "width": 900,
   "height": 1350
  },
+ "11": {
+  "src": "bulletins/11.webp",
+  "pdf": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/12/12.27.26Bulletin-am-6x9-1.pdf",
+  "page": 7,
+  "width": 900,
+  "height": 1350
+ },
  "15": {
   "src": "bulletins/15.webp",
   "pdf": "https://faithtacoma.sfo2.cdn.digitaloceanspaces.com/2026/09/9.20.26Bulletin-pm-6x9-1.pdf",
